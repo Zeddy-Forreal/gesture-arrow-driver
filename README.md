@@ -55,7 +55,7 @@ The alarm plays `alarm.wav` / `alarm.mp3` / `alarm.ogg` if you put one next to `
 Python **3.9 – 3.12** is needed (MediaPipe's older `solutions` API, used here, is not in newer releases).
 
 ```bash
-git clone https://github.com/<your-name>/gesture-arrow-driver.git
+git clone https://github.com/Zeddy-Forreal/gesture-arrow-driver.git
 cd gesture-arrow-driver
 python -m venv venv
 # Windows: venv\Scripts\activate      macOS/Linux: source venv/bin/activate
